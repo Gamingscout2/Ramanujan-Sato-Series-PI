@@ -1,0 +1,6 @@
+Ok so it is pretty simple, MPFR documentation says that you should use the 
+CC compiler and to include references to certain libraries, noted here:
+ 
+	cc -o program program.c -lmpfr -lgmp
+
+https://www.mpfr.org/mpfr-current/mpfr.html
